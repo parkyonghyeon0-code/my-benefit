@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "title": "청년 월세 특별지원",
+    "region": ["전국"],
+    "ageMin": 19,
+    "ageMax": 34,
+    "target": "청년",
+    "summary": "무주택 청년에게 월 최대 20만 원, 최대 12개월 지원",
+    "deadline": "상시 신청",
+    "applyUrl": ""
+  },
+  {
+    "id": "2",
+    "title": "경기도 청년 기본소득",
+    "region": ["경기"],
+    "ageMin": 24,
+    "ageMax": 24,
+    "target": "청년",
+    "summary": "경기도 거주 만 24세 청년에게 분기별 25만 원(연 100만 원) 지역화폐 지급",
+    "deadline": "분기별 접수",
+    "applyUrl": ""
+  },
+  {
+    "id": "3",
+    "title": "소상공인 정책자금 저금리 대환대출",
+    "region": ["전국"],
+    "ageMin": 20,
+    "ageMax": 80,
+    "target": "소상공인",
+    "summary": "고금리 대출을 연 4%대 저금리로 전환해 이자 부담 경감",
+    "deadline": "예산 소진 시까지",
+    "applyUrl": ""
+  },
+  {
+    "id": "4",
+    "title": "서울시 임산부 교통비 지원",
+    "region": ["서울"],
+    "ageMin": 19,
+    "ageMax": 50,
+    "target": "육아·가구",
+    "summary": "서울 거주 임산부에게 교통비 70만 원 바우처 포인트 지급",
+    "deadline": "출산 후 3개월 이내",
+    "applyUrl": ""
+  },
+  {
+    "id": "5",
+    "title": "국민취업지원제도 (구직촉진수당)",
+    "region": ["전국"],
+    "ageMin": 15,
+    "ageMax": 69,
+    "target": "구직자",
+    "summary": "취업 지원 서비스와 함께 월 50만 원씩 최대 6개월 수당 지급",
+    "deadline": "연중 상시",
+    "applyUrl": ""
+  }
+]
