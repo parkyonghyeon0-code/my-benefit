@@ -16,22 +16,53 @@ interface Benefit {
 }
 
 const BENEFITS: Benefit[] = benefitsData;
-const REGIONS = ["전체", "서울", "경기", "인천", "부산"];
+const REGIONS = [
+  "전체",
+  "전국",
+  "서울",
+  "경기",
+  "인천",
+  "부산",
+  "대구",
+  "광주",
+  "대전",
+  "울산",
+  "세종",
+  "강원",
+  "충북",
+  "충남",
+  "전북",
+  "전남",
+  "경북",
+  "경남",
+  "제주",
+];
 const TARGETS = ["전체", "청년", "소상공인", "육아·가구", "구직자", "일반"];
 
 export default function Home() {
   const [region, setRegion] = useState("전체");
   const [age, setAge] = useState("27");
   const [target, setTarget] = useState("전체");
+  const [keyword, setKeyword] = useState("");
+  const [visibleCount, setVisibleCount] = useState(12);
 
   const filtered = BENEFITS.filter((item) => {
     const matchRegion =
-      region === "전체" || item.region.includes("전국") || item.region.includes(region);
+      region === "전체" ||
+      (region === "전국"
+        ? item.region.includes("전국")
+        : item.region.includes("전국") || item.region.includes(region));
     const numAge = Number(age);
     const matchAge = !age || (numAge >= item.ageMin && numAge <= item.ageMax);
     const matchTarget = target === "전체" || item.target === target;
-    return matchRegion && matchAge && matchTarget;
+    const normalizedKeyword = keyword.trim().toLocaleLowerCase();
+    const matchKeyword =
+      !normalizedKeyword ||
+      item.title.toLocaleLowerCase().includes(normalizedKeyword) ||
+      item.summary.toLocaleLowerCase().includes(normalizedKeyword);
+    return matchRegion && matchAge && matchTarget && matchKeyword;
   });
+  const visibleBenefits = filtered.slice(0, visibleCount);
 
   return (
     <main className="min-h-screen bg-slate-100 py-10 px-4 text-slate-900">
@@ -47,13 +78,33 @@ export default function Home() {
 
         <section className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-5">
           <div>
+            <label htmlFor="benefit-keyword" className="block text-sm font-bold text-slate-800 mb-2">
+              키워드 검색
+            </label>
+            <input
+              id="benefit-keyword"
+              type="search"
+              value={keyword}
+              onChange={(e) => {
+                setKeyword(e.target.value);
+                setVisibleCount(12);
+              }}
+              placeholder="제목·요약에서 검색"
+              className="w-full rounded-xl border-2 border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"
+            />
+          </div>
+
+          <div>
             <label className="block text-sm font-bold text-slate-800 mb-2">거주 지역</label>
             <div className="flex flex-wrap gap-2">
               {REGIONS.map((r) => (
                 <button
                   key={r}
                   type="button"
-                  onClick={() => setRegion(r)}
+                  onClick={() => {
+                    setRegion(r);
+                    setVisibleCount(12);
+                  }}
                   className={`px-4 py-2 rounded-xl text-sm font-semibold transition cursor-pointer ${
                     region === r
                       ? "bg-blue-600 text-white shadow-sm"
@@ -73,7 +124,10 @@ export default function Home() {
                 <button
                   key={t}
                   type="button"
-                  onClick={() => setTarget(t)}
+                  onClick={() => {
+                    setTarget(t);
+                    setVisibleCount(12);
+                  }}
                   className={`px-4 py-2 rounded-xl text-sm font-semibold transition cursor-pointer ${
                     target === t
                       ? "bg-indigo-600 text-white shadow-sm"
@@ -92,13 +146,19 @@ export default function Home() {
               <input
                 type="number"
                 value={age}
-                onChange={(e) => setAge(e.target.value)}
+                onChange={(e) => {
+                  setAge(e.target.value);
+                  setVisibleCount(12);
+                }}
                 placeholder="예: 29"
                 className="w-32 rounded-xl border-2 border-slate-200 px-3 py-2 text-sm font-semibold focus:border-blue-500 focus:outline-none"
               />
               <button
                 type="button"
-                onClick={() => setAge("")}
+                onClick={() => {
+                  setAge("");
+                  setVisibleCount(12);
+                }}
                 className="px-3.5 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold transition cursor-pointer"
               >
                 나이 무관
@@ -119,7 +179,7 @@ export default function Home() {
               선택한 조건에 맞는 지원금이 없습니다. 조건을 넓혀보세요.
             </div>
           ) : (
-            filtered.map((item) => (
+            visibleBenefits.map((item) => (
               <div
                 key={item.id}
                 className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 flex flex-col gap-3 hover:border-blue-300 transition"
@@ -149,6 +209,17 @@ export default function Home() {
                 )}
               </div>
             ))
+          )}
+          {visibleCount < filtered.length && (
+            <div className="flex justify-center">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((count) => count + 12)}
+                className="px-5 py-3 rounded-xl bg-white border border-slate-300 text-sm font-bold text-slate-700 shadow-sm hover:bg-slate-50 transition cursor-pointer"
+              >
+                더 보기 (+{Math.min(12, filtered.length - visibleCount)}건)
+              </button>
+            </div>
           )}
         </section>
       </div>
