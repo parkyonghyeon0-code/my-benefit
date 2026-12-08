@@ -128,5 +128,692 @@
     "summary": "산지위판장 및 수산물 도매시장 대상 어대금 결제 및 직거래 자금 융자(금리 1.5~3%) 지원",
     "deadline": "공고일로부터 2주",
     "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=516499&bnefType=all&svcId=119200000027"
+  },
+  {
+    "id": "119200000044",
+    "title": "수산경영인회생자금",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어려움에 빠진 어업경영체를 대상으로 수산경영회생자금 융자 지원",
+    "deadline": "2026.1.1.~2026.12.10.",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=518656&bnefType=all&svcId=119200000044"
+  },
+  {
+    "id": "119200000045",
+    "title": "어업경영자금 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인 및 어업법인을 대상으로 저금리(2.0~3% 또는 변동) 운영자금 지원",
+    "deadline": "연중",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999217&bnefType=all&svcId=119200000045"
+  },
+  {
+    "id": "119200000053",
+    "title": "TAC 참여어업인 경영개선자금 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "TAC 참여 어업인에게 경영개선자금 융자지원",
+    "deadline": "연중",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=519397&bnefType=all&svcId=119200000053"
+  },
+  {
+    "id": "119200000055",
+    "title": "연안선박 현대화 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "해운법에 따른 내항운송사업자 등에게 연안선박 건조를 위한 대출이자의 2.0~2.5% 지원",
+    "deadline": "사업공모기간중 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=519891&bnefType=all&svcId=119200000055"
+  },
+  {
+    "id": "119200000056",
+    "title": "안전복지형 연근해어선 기반구축",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "노후화된 연근해 어선을 교체하고자 하는 자에게 현대화 어선으로 대체 건조 지원",
+    "deadline": "연초 모집공고에 따름",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=520320&bnefType=all&svcId=119200000056"
+  },
+  {
+    "id": "119200000059",
+    "title": "어업활동 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "사고·질병 등으로 어업활동이 곤란한 어가 대상으로 대체인력 채용비용 지원",
+    "deadline": "상시 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696042&bnefType=all&svcId=119200000059"
+  },
+  {
+    "id": "119200000066",
+    "title": "어업인 역량 강화 교육 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인 단체교육이 가능한 기관 등을 대상으로 역량강화 교육 지원",
+    "deadline": "매년초 모집공고에 따름",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588330&bnefType=all&svcId=119200000066"
+  },
+  {
+    "id": "119200000067",
+    "title": "어업인안전조업교육지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인을 대상으로 안전조업 교육 프로그램 지원",
+    "deadline": "연중신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999215&bnefType=all&svcId=119200000067"
+  },
+  {
+    "id": "119200000070",
+    "title": "창업어가멘토링지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업후계자 및 창업어가에게 1인당 월 60만원 한도로 기술, 경영 교육지도 제공",
+    "deadline": "매년 초 지자체별 모집공고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999218&bnefType=all&svcId=119200000070"
+  },
+  {
+    "id": "119200000073",
+    "title": "어업인및어업인후계자교육지원(수산업경영인교육)",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인 종사자 등에게 후계어업인력을 육성할 무상 교육 프로그램 제공",
+    "deadline": "매년 초 지자체별 모집공고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999213&bnefType=all&svcId=119200000073"
+  },
+  {
+    "id": "119200000074",
+    "title": "천일염 장기저장시설 설치지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "천일염 생산자 등을 대상으로 천일염장기저장시설 설치 지원",
+    "deadline": "지자체 사업 공고시",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999220&bnefType=all&svcId=119200000074"
+  },
+  {
+    "id": "119200000076",
+    "title": "어촌지도자교육지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어촌지도자를 대상으로 지도자 양성을 위한 무상교육 프로그램 제공",
+    "deadline": "접수기관 별 상이",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999216&bnefType=all&svcId=119200000076"
+  },
+  {
+    "id": "119200000077",
+    "title": "천일염포장재지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "천일염 생산자, 협동조합 등을 대상으로 천일염포장재를 지원",
+    "deadline": "지자체 사업 공고시",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588354&bnefType=all&svcId=119200000077"
+  },
+  {
+    "id": "119200000078",
+    "title": "염전 바닥재 개선 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "천일염 관련 종사자 및 단체 등에게 염전바닥재 개선을 위한 비용 지원",
+    "deadline": "지자체 사업 공고시",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588355&bnefType=all&svcId=119200000078"
+  },
+  {
+    "id": "119200000082",
+    "title": "수산물 물류환경 개선",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인 및 생산자단체 등에게 지게차, 파렛트, 어상자 등 물류기기 임차·구매비용 지원",
+    "deadline": "접수기관 별 상이",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588382&bnefType=all&svcId=119200000082"
+  },
+  {
+    "id": "119200000085",
+    "title": "항로표지 전문교육 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "항로표지 관련 종사자 대상 전문 교육 및 훈련 프로그램 제공",
+    "deadline": "상시 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588387&bnefType=all&svcId=119200000085"
+  },
+  {
+    "id": "119200000097",
+    "title": "어선어업생산자 단체 자조금 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산자조금 운영단체에 1:1 매칭펀드 기금 지원",
+    "deadline": "상시 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588415&bnefType=all&svcId=119200000097"
+  },
+  {
+    "id": "119200000109",
+    "title": "인증부표 교체비용 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "스티로폼 부표를 인증부표로 교체하는 비용의 일부 지원",
+    "deadline": "지자체 문의",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999221&bnefType=all&svcId=119200000109"
+  },
+  {
+    "id": "119200000110",
+    "title": "패각 친환경 처리 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "양식장 폐패각 친환경 처리 및 운반비 일부 지원",
+    "deadline": "지자체 문의",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999211&bnefType=all&svcId=119200000110"
+  },
+  {
+    "id": "119200000111",
+    "title": "수산동물질병 예방백신 공급 지원",
+    "region": [
+      "경북",
+      "전남",
+      "경남",
+      "충남"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산동물의약품 백신 및 면역증강제 구입 비용 지원 (국고 30%, 지방비 30%, 자부담 40%)",
+    "deadline": "공고문 참고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=594736&bnefType=all&svcId=119200000111"
+  },
+  {
+    "id": "119200000113",
+    "title": "방역사업비 지원(질병 예찰 및 방역, 교육)",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "양식어업인 등에게 방역교육, 질병진단 및 수당 등 경비 지원",
+    "deadline": "공고문 참고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588554&bnefType=all&svcId=119200000113"
+  },
+  {
+    "id": "119200000115",
+    "title": "수산생물 방역장비 지원",
+    "region": [
+      "충북",
+      "충남",
+      "전북",
+      "전남",
+      "경남"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "신종질병 및 해외전염병 진단 장비 도입비 지원 (국고 50%, 지방비 50%)",
+    "deadline": "지자체 문의",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999208&bnefType=all&svcId=119200000115"
+  },
+  {
+    "id": "119200000116",
+    "title": "유해생물 구제(쏙)",
+    "region": [
+      "충남",
+      "전남"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "쏙 구제에 필요한 모래살포, 장비 구입 및 임대 등 지원 (국고 50%, 지방비 30%, 자부담 20%)",
+    "deadline": "공고문 참고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=594735&bnefType=all&svcId=119200000116"
+  },
+  {
+    "id": "119200000117",
+    "title": "유해생물 구제(기생충)",
+    "region": [
+      "서울",
+      "경기",
+      "인천",
+      "부산",
+      "울산",
+      "강원",
+      "충북",
+      "충남",
+      "전북",
+      "전남",
+      "경북",
+      "경남",
+      "제주"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "양식업 기생충 구제 약품 구입 및 예찰 비용 전액 지원 (국고 100%)",
+    "deadline": "지자체 문의",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999206&bnefType=all&svcId=119200000117"
+  },
+  {
+    "id": "119200000118",
+    "title": "낚시 전문교육 제공",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "낚시어선 및 낚시터 종사자 대상 전문 교육 프로그램 제공",
+    "deadline": "상시 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588579&bnefType=all&svcId=119200000118"
+  },
+  {
+    "id": "119200000120",
+    "title": "자율관리어업 우수 공동체 육성사업비",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "자율관리어업공동체 활동실적 평가에 따른 우수 공동체 육성사업비 지원",
+    "deadline": "접수기관 별 상이",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588590&bnefType=all&svcId=119200000120"
+  },
+  {
+    "id": "119200000126",
+    "title": "양식장 친환경에너지 보급",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업인 및 생산자단체 대상 에너지절감시설(히트펌프) 설치 지원 (국비 60%, 지방비 20%, 자부담 20%)",
+    "deadline": "지자체 문의",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589372&bnefType=all&svcId=119200000126"
+  },
+  {
+    "id": "119200000128",
+    "title": "국내 물류센터 이용 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산물 수출 관련 개인 또는 단체에 국내 공동물류센터 활수조 이용 경비 지원",
+    "deadline": "별도 공고기한 내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588938&bnefType=all&svcId=119200000128"
+  },
+  {
+    "id": "119200000129",
+    "title": "해외 공동물류센터 이용 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산물 수출 관련 개인 또는 단체에 창고 보관료 및 운송료 일부 지원",
+    "deadline": "별도 공고기한 내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588940&bnefType=all&svcId=119200000129"
+  },
+  {
+    "id": "119200000130",
+    "title": "리스크안전망 구축",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산물 수출 관련 환변동 등 리스크 대응 소요 경비 지원",
+    "deadline": "별도 공고기한 내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999222&bnefType=all&svcId=119200000130"
+  },
+  {
+    "id": "119200000133",
+    "title": "수산식품 선도조직 육성",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산물 수출 품목별 선도조직 구성, 마케팅, 관리·운영비용 등 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588962&bnefType=all&svcId=119200000133"
+  },
+  {
+    "id": "119200000135",
+    "title": "수산식품 유망상품화",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산물 수출 관련 개인 또는 단체에게 유망상품 개발 및 마케팅 경비 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588980&bnefType=all&svcId=119200000135"
+  },
+  {
+    "id": "119200000136",
+    "title": "수산식품 기업 바우처",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "글로벌 수산식품 수출 기업 육성을 위해 컨설팅, 상품개발, 마케팅 비용 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588991&bnefType=all&svcId=119200000136"
+  },
+  {
+    "id": "119200000137",
+    "title": "수산식품 국제인증 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "할랄, 코셔, MSC, ASC 등 국제인증 취득 소요경비 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588997&bnefType=all&svcId=119200000137"
+  },
+  {
+    "id": "119200000138",
+    "title": "수산식품 무역지원센터",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산기업 해외 거래선 발굴 및 인큐베이팅 등 무역애로해소 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589001&bnefType=all&svcId=119200000138"
+  },
+  {
+    "id": "119200000139",
+    "title": "국제수산식품박람회",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "박람회 참가 및 한국관 운영에 필요한 부스임차료 및 운송·통관비 등 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589002&bnefType=all&svcId=119200000139"
+  },
+  {
+    "id": "119200000143",
+    "title": "수산식품 가공설비 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산식품 가공업체의 품질관리 및 생산성 제고를 위한 기기 개선비용 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589014&bnefType=all&svcId=119200000143"
+  },
+  {
+    "id": "119200000153",
+    "title": "원양어선원 해외묘지 관리 및 국내이장 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "노후 선원묘역·묘비 개보수 및 국내 이장 지원",
+    "deadline": "모집기간 별도공고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589301&bnefType=all&svcId=119200000153"
+  },
+  {
+    "id": "119200000154",
+    "title": "러시아감독관 승선선박 경비 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "러시아 수역 입어 어선의 안전 및 준법 조업을 위한 감독관 승선 경비 일부 지원",
+    "deadline": "모집기간 별도공고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=589304&bnefType=all&svcId=119200000154"
+  },
+  {
+    "id": "119200000157",
+    "title": "수산장비 임대",
+    "region": [
+      "경기",
+      "전북",
+      "전남",
+      "경북",
+      "경남",
+      "제주",
+      "인천",
+      "충남"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "국가 예산으로 고가 수산장비를 구입하여 지자체 또는 위탁 기관을 통해 어업인에게 임대",
+    "deadline": "지자체 또는 위탁운영기관 공고에 따름",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=682364&bnefType=all&svcId=119200000157"
+  },
+  {
+    "id": "119200000162",
+    "title": "선원복지고용센터 운영",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "선원 및 직계가족을 위한 휴양콘도, 장학사업, 무료법률구조 등 복지서비스 제공",
+    "deadline": "사업공고에 따름",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696180&bnefType=all&svcId=119200000162"
+  },
+  {
+    "id": "119200000164",
+    "title": "수산식품 무역상담회",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산식품 수출을 위한 현지 바이어 발굴 및 매칭, 무역상담 참가 비용 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696415&bnefType=all&svcId=119200000164"
+  },
+  {
+    "id": "119200000165",
+    "title": "수산물통합마케팅",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "온오프라인 판촉 행사, 해외 온라인 K씨푸드관 입점 등 해외 마케팅 지원",
+    "deadline": "별도 공고기한내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696433&bnefType=all&svcId=119200000165"
+  },
+  {
+    "id": "119200000166",
+    "title": "이동수리소 운영",
+    "region": [
+      "부산",
+      "인천",
+      "울산",
+      "경기",
+      "강원",
+      "충남",
+      "전북",
+      "전남",
+      "경북",
+      "경남",
+      "제주"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "어업용 기자재 이동 점검 및 소규모 부품 교체 비용 연 최대 40만 원 지원",
+    "deadline": "지자체별 운영 일정에 따름",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696619&bnefType=all&svcId=119200000166"
+  },
+  {
+    "id": "119200000168",
+    "title": "해외진출 및 협상전문관 지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "국제수산협상 전문관을 위한 전문인력 육성 프로그램 및 통상 협상 대응 지원",
+    "deadline": "별도 공고기한 내",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696920&bnefType=all&svcId=119200000168"
+  },
+  {
+    "id": "119200000173",
+    "title": "원양산업 통계조사",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "원양산업 종사자, 기업 등을 대상으로 현황 및 경영실태 종합 조사 지원",
+    "deadline": "접수기관 별 상이",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697556&bnefType=all&svcId=119200000173"
+  },
+  {
+    "id": "119200000174",
+    "title": "청년어촌정착지원",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 18,
+    "ageMax": 39,
+    "target": "청년",
+    "summary": "만 40세 미만 어업경영 3년 이하 수산업 경영인에게 월 최대 110만원 정착자금 지원",
+    "deadline": "40세 미만 어업경영 3년 이하까지 신청",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=697576&bnefType=all&svcId=119200000174"
+  },
+  {
+    "id": "119200000176",
+    "title": "해양문화행사 및 해양영토 대장정",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "초등학생부터 일반인까지 해양사진대전 및 해양캠프 등 문화행사 참여 지원",
+    "deadline": "수시",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=698296&bnefType=all&svcId=119200000176"
+  },
+  {
+    "id": "119200000191",
+    "title": "조건불리지역 직접지불제",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "조건불리지역(도서 및 접경지역) 어업경영 어가 대상 연간 80만원 소득 보전 지원",
+    "deadline": "시군구별 공고 참조",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797587&bnefType=all&svcId=119200000191"
+  },
+  {
+    "id": "119200000192",
+    "title": "수산업경영인육성사업",
+    "region": [
+      "전국"
+    ],
+    "ageMin": 0,
+    "ageMax": 100,
+    "target": "일반",
+    "summary": "수산업경영인 선정자에게 최대 5억원 융자 지원 및 이자 일부 지원",
+    "deadline": "시도별 공고 참고",
+    "applyUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=797588&bnefType=all&svcId=119200000192"
   }
 ]
