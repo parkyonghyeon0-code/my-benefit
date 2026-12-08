@@ -4,7 +4,9 @@ import { GoogleGenAI, Type } from "@google/genai";
 // 로컬 실행 시 .env.local 파일 자동 불러오기
 try {
   process.loadEnvFile(".env.local");
-} catch {}
+} catch (error) {
+  if (error.code !== "ENOENT") throw error;
+}
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 const REGIONS = [
@@ -78,43 +80,57 @@ ${JSON.stringify(rawList)}
 `;
 
   let response;
-  const models = ["gemini-3.5-flash-lite", "gemini-3.6-flash"];
+  const models = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.8-flash"];
   for (const model of models) {
-    try {
-      response = await ai.models.generateContent({
-        model,
-        contents: prompt,
-        config: {
-          responseMimeType: "application/json",
-          responseSchema: {
-            type: Type.ARRAY,
-            items: {
-              type: Type.OBJECT,
-              properties: {
-                id: { type: Type.STRING },
-                title: { type: Type.STRING },
-                region: {
-                  type: Type.ARRAY,
-                  items: { type: Type.STRING, enum: REGIONS },
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        response = await ai.models.generateContent({
+          model,
+          contents: prompt,
+          config: {
+            responseMimeType: "application/json",
+            responseSchema: {
+              type: Type.ARRAY,
+              items: {
+                type: Type.OBJECT,
+                properties: {
+                  id: { type: Type.STRING },
+                  title: { type: Type.STRING },
+                  region: {
+                    type: Type.ARRAY,
+                    items: { type: Type.STRING, enum: REGIONS },
+                  },
+                  ageMin: { type: Type.INTEGER },
+                  ageMax: { type: Type.INTEGER },
+                  target: { type: Type.STRING },
+                  summary: { type: Type.STRING },
+                  deadline: { type: Type.STRING },
+                  applyUrl: { type: Type.STRING },
                 },
-                ageMin: { type: Type.INTEGER },
-                ageMax: { type: Type.INTEGER },
-                target: { type: Type.STRING },
-                summary: { type: Type.STRING },
-                deadline: { type: Type.STRING },
-                applyUrl: { type: Type.STRING },
+                required: ["id", "title", "region", "ageMin", "ageMax", "target", "summary", "deadline", "applyUrl"],
               },
-              required: ["id", "title", "region", "ageMin", "ageMax", "target", "summary", "deadline", "applyUrl"],
             },
           },
-        },
-      });
-      break; // 성공하면 반복 종료
-    } catch (err) {
-      console.log(`${model} 혼잡, 다음 모델로 재시도...`);
+        });
+        break;
+      } catch (err) {
+        const errorMessage = err instanceof Error ? err.message : String(err);
+        const statusCode = Number(err?.status ?? err?.statusCode);
+        console.error(`${model} 요청 실패: ${errorMessage}`);
+
+        if ((statusCode === 429 || statusCode === 503) && attempt < 3) {
+          console.log(`${statusCode} 오류: 5초 후 재시도합니다 (${attempt}/3).`);
+          await new Promise((resolve) => setTimeout(resolve, 5000));
+          continue;
+        }
+        break;
+      }
     }
+    if (response) break;
   }
-  if (!response) throw new Error("모든 Gemini 모델이 일시적으로 혼잡합니다.");
+  if (!response) {
+    throw new Error("모든 Gemini 모델 요청에 실패했습니다. 각 모델의 오류 로그를 확인하세요.");
+  }
   return JSON.parse(response.text);
 }
 
@@ -138,6 +154,7 @@ async function main() {
   }
 
   console.log(`-> 신규 ${newServices.length}건 확인. Gemini로 15건씩 구조화 중...`);
+  fs.mkdirSync("data", { recursive: true });
   const structured = [];
   for (let index = 0; index < newServices.length; index += 15) {
     const batch = newServices.slice(index, index + 15);
@@ -159,9 +176,14 @@ async function main() {
       throw new Error("Gemini 응답에서 일부 서비스ID가 누락되었습니다.");
     }
     structured.push(...result);
+    fs.writeFileSync(
+      "data/benefits.json",
+      JSON.stringify([...existing, ...structured], null, 2),
+      "utf-8",
+    );
+    console.log(`-> ${structured.length}/${newServices.length}건 저장 완료.`);
   }
 
-  fs.mkdirSync("data", { recursive: true });
   const merged = [...existing, ...structured];
   fs.writeFileSync("data/benefits.json", JSON.stringify(merged, null, 2), "utf-8");
   console.log(`2. 완료! data/benefits.json에 신규 ${structured.length}건을 추가해 총 ${merged.length}건 저장했습니다.`);
